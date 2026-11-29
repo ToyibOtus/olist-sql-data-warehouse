@@ -72,7 +72,7 @@ CREATE TABLE etl.step_log
 	rows_flagged INT NOT NULL DEFAULT 0,
 	CONSTRAINT fk_step_log_batch_id FOREIGN KEY (batch_id) REFERENCES etl.batch_log (batch_id),
 	CONSTRAINT chk_step_log_layer CHECK(layer IN ('Bronze', 'Silver', 'Gold')),
-	CONSTRAINT chk_step_log_step_load_status CHECK(step_load_status IN ('Running', 'Successful', 'Failed', 'N/A'))
+	CONSTRAINT chk_step_log_step_load_status CHECK(step_load_status IN ('Running', 'Successful', 'Failed'))
 );
 GO
 
