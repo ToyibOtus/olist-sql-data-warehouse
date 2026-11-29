@@ -1852,7 +1852,7 @@ BEGIN
 					@batch_start_time,
 					@error_time,
 					@batch_load_duration,
-					'N/A',
+					@batch_load_status,
 					@rows_extracted,
 					@rows_inserted,
 					@rows_updated,
