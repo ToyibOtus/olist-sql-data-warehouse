@@ -1783,7 +1783,7 @@ BEGIN
 					@batch_start_time,
 					@error_time,
 					@batch_load_duration,
-					@batch_load_status,
+					'N/A',
 					@rows_extracted,
 					@rows_inserted
 				);
