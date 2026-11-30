@@ -1626,7 +1626,7 @@ BEGIN
 		CASE WHEN v.records_failed = 0 THEN 'Data quality check passed.' ELSE v.fail_message END FROM #dq_checks_sellers s CROSS APPLY(
 		VALUES
 		('Invalid seller_id', 'Critical', count_invalid_seller_id, 'NULL, or empty space or string, or unwanted spaces detected in field seller_id.'),
-		('Primary Key Duplicates', 'Critical', count_primary_key_duplicates, 'Duplicates deteceted in primary key pk_sellers.'),
+		('Primary Key Duplicates', 'Critical', count_primary_key_duplicates, 'Duplicates detected in primary key pk_sellers.'),
 		('Invalid seller_zip_code_prefix', 'Minor', count_invalid_seller_zip_code_prefix, 'NULL, or empty space or string, or negative values detected in field seller_zip_code_prefix.'),
 		('Invalid seller_city', 'Minor', count_invalid_seller_city, 'NULL, or empty space or string, or unwanted spaces detected in field seller_city.'),
 		('Invalid seller_state', 'Minor', count_invalid_seller_state, 'NULL, or empty space or string, or unwanted spaces detected in field seller_state.')
